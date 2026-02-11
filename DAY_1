@@ -1,0 +1,147 @@
+In day1 I have learnt about the sharepoint with real time understanding. 
+->1st we will learnt what is sharepoint? 
+
+  SharePoint is like a digital company building where departments collaborate, store files, and manage structured information securely.”
+
+->Now we will understand this clearly. 
+Imagine it’s your first day at a large company.
+
+You walk into the office. There are hundreds of employees. HR, IT, Finance, Operations, Legal — all working on different things. Everyone is creating documents every day. Policies. Contracts. Reports. Project plans. Training materials.
+
+Now imagine this company has no central system.
+
+People are emailing files back and forth.
+“Final_version.docx”
+“Final_version2.docx”
+“Final_final_version3.docx”
+
+Someone deletes a file accidentally.
+Someone edits the wrong version.
+Someone sees confidential HR data they shouldn’t.
+
+The company needs order.
+
+That’s where SharePoint comes in.
+
+  Think of SharePoint as the company’s digital building.
+
+Not a physical building.
+A digital one.
+
+When a company buys Microsoft 365, SharePoint comes with it. It becomes the central place where everything lives.
+
+Instead of saving documents on personal laptops, everything goes into this digital building.
+
+
+  The Structure of the Building
+
+When you first log into SharePoint, you are entering the company’s digital headquarters.
+
+At the top level, there’s the company environment — like the land the building sits on. That’s called the tenant. It’s usually something like:
+
+companyname.sharepoint.com
+
+Now inside that building, there are different rooms.
+
+Each room represents a department.
+
+There’s an HR room.
+An IT room.
+A Finance room.
+A Marketing room.
+
+These rooms are called Sites.
+
+Each department has its own space to work, collaborate, and store documents.
+
+Inside a Department Room
+
+Let’s walk into the HR site.
+
+Inside HR’s room, you don’t just see random papers everywhere. You see organized cabinets.
+
+Each cabinet is a Document Library.
+
+One cabinet might be called “Policies.”
+Another might be “Employee Records.”
+Another might be “Training Materials.”
+
+Now here’s the important part.
+
+These are not just normal folders.
+
+They are smart cabinets.
+
+If someone updates a policy document, SharePoint remembers every version. You can go back in time and restore the older one.
+
+If someone shouldn’t see salary data, you lock that cabinet. Only HR managers can open it.
+
+This is where SharePoint becomes powerful — it controls who can see what.
+
+Now Imagine HR Needs Tracking
+
+Let’s say HR wants to track new employee onboarding.
+
+Instead of creating another messy Excel file that gets emailed around, they create something called a List.
+
+A List is like an Excel sheet that lives online inside SharePoint.
+
+Columns might be:
+
+Employee Name
+Start Date
+Manager
+Status
+Equipment Assigned
+
+But here’s the difference — this Excel-like table is shared in real time. Everyone sees updates instantly. You can filter it, search it, automate it.
+
+It becomes structured company data instead of scattered spreadsheets.
+
+  Security Makes It Enterprise-Ready
+
+Here’s something important.
+
+Not everyone in the company should see everything.
+
+Finance should not see HR salaries.
+Marketing should not see legal contracts.
+
+SharePoint allows administrators to control access at:
+
+Site level
+Library level
+Folder level
+Even file level
+
+So this digital building has doors, locks, keys, and access cards.
+
+And everything is monitored.
+
+  How It Connects to Other Tools
+
+Now imagine you’re using Microsoft Teams.
+
+When someone creates a Team in Teams, guess what happens in the background?
+
+SharePoint automatically creates a site.
+
+Every file shared in Teams actually lives inside SharePoint.
+
+You just don’t see it directly.
+
+That’s how central SharePoint is.
+
+Even OneDrive — your personal file storage — is actually powered by SharePoint behind the scenes.
+
+  Large companies love SharePoint because:
+
+It centralizes information.
+It controls access.
+It tracks versions.
+It integrates with workflows.
+It reduces chaos.
+
+Without it, collaboration becomes messy.
+
+With it, everything becomes structured.
