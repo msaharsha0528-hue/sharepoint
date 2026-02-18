@@ -1,0 +1,189 @@
+Permissions & Security 
+
+Today is about answering one big question:
+
+“Who can see what?”
+
+That’s what SharePoint security is all about.
+
+🏢 Step 1 – Understanding Permission Levels
+
+Imagine you created a SharePoint site for HR.
+
+Now different people need different access.
+
+Some people should only read documents.
+Some should edit.
+Some should manage everything.
+
+SharePoint handles this using Permission Levels.
+
+Think of permission levels like predefined job roles.
+
+For example:
+
+Read → Can only view documents
+
+Contribute → Can add and edit documents
+
+Edit → Can manage lists and libraries
+
+Full Control → Can manage everything, including permissions
+
+These are bundles of granular permissions grouped together.
+
+Behind the scenes, each permission level is a combination of individual rights like:
+
+View Items
+
+Add Items
+
+Delete Items
+
+Manage Permissions
+
+Approve Items
+
+But instead of assigning each small right individually, SharePoint groups them into these permission levels.
+
+So when you give someone “Contribute,” you’re giving them a package of rights.
+
+That’s the first layer.
+
+🔐 Step 2 – Role-Based Access Control (RBAC)
+
+Now here’s where enterprise design comes in.
+
+You should NEVER assign permissions directly to individual users.
+
+Instead, you assign permissions to groups.
+
+This is called Role-Based Access Control.
+
+Imagine HR team has 20 employees.
+
+Instead of manually giving access to each person one by one, you:
+
+Create an HR Members group.
+
+Assign Contribute permission to that group.
+
+Add users into that group.
+
+Now if someone joins or leaves the company, you only update the group membership — not the site permissions.
+
+This makes it scalable and manageable.
+
+So the principle is:
+
+Users → Added to Groups → Groups assigned Permission Levels
+
+That’s proper RBAC.
+
+🔄 Step 3 – Permission Inheritance
+
+Now let’s understand hierarchy.
+
+SharePoint follows inheritance.
+
+Imagine this structure:
+
+Site
+→ Library
+→ Folder
+→ File
+
+By default, permissions flow from top to bottom.
+
+If someone has access to the Site, they automatically have access to everything inside it.
+
+That’s inheritance.
+
+But sometimes, you need to restrict something.
+
+For example:
+
+HR site contains a library called “Salary Data.”
+
+You don’t want all HR members to see salary data.
+
+So you break inheritance at the library level.
+
+Once inheritance is broken:
+
+That library no longer follows the site’s permissions.
+
+It gets its own unique permission set.
+
+Now you can assign access only to HR Managers.
+
+This is powerful — but dangerous if overused.
+
+Because too many broken inheritance levels create a permission nightmare.
+
+👥 Step 4 – Security Groups vs Microsoft 365 Groups
+
+Now let’s clear a common confusion.
+
+There are two types of groups involved.
+
+SharePoint Security Groups
+
+These exist inside a SharePoint site.
+
+Examples:
+
+Site Owners
+
+Site Members
+
+Site Visitors
+
+They control permissions inside SharePoint.
+
+Microsoft 365 Groups
+
+These are broader.
+
+When you create a modern Team Site, SharePoint automatically creates a Microsoft 365 Group.
+
+That group connects:
+
+SharePoint
+
+Teams
+
+Outlook
+
+Planner
+
+If you add someone to the Microsoft 365 Group, they automatically get access to the connected SharePoint site.
+
+So:
+
+SharePoint Groups = Site-level access control
+Microsoft 365 Groups = Cross-service membership container
+
+Understanding this difference is very important in interviews.
+
+🛡 Step 5 – Governance Best Practices
+
+Now think like an architect.
+
+Security should not be random.
+
+Best practices include:
+
+Never assign permissions directly to individuals.
+
+Use groups always.
+
+Limit breaking inheritance.
+
+Use least privilege principle.
+
+Regularly audit permissions.
+
+Avoid giving too many Full Control users.
+
+Enterprise SharePoint environments fail not because of technical issues — but because of poor governance.
